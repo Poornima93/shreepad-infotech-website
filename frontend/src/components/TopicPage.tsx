@@ -10,6 +10,8 @@ export type TopicCard = {
   title: string;
   summary: string;
   points: string[];
+  image: string;
+  imageAlt: string;
 };
 
 export default function TopicPage({
@@ -49,6 +51,7 @@ export default function TopicPage({
         <div className="topic-grid">
           {cards.map((card) => (
             <article className="topic-card" key={card.title}>
+              <Image className={styles.cardImage} src={card.image} alt={card.imageAlt} width={640} height={300} />
               <span className="topic-card-eyebrow">{card.eyebrow}</span>
               <h2>{card.title}</h2>
               <p>{card.summary}</p>
