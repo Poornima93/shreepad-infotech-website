@@ -1,7 +1,9 @@
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight, CheckCircle2 } from "lucide-react";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
+import styles from "./TopicPage.module.css";
 
 export type TopicCard = {
   eyebrow: string;
@@ -16,6 +18,8 @@ export default function TopicPage({
   accent,
   intro,
   cards,
+  heroImage,
+  heroImageAlt,
   cta = "Talk with our team",
 }: {
   eyebrow: string;
@@ -23,16 +27,24 @@ export default function TopicPage({
   accent: string;
   intro: string;
   cards: TopicCard[];
+  heroImage: string;
+  heroImageAlt: string;
   cta?: string;
 }) {
   return (
     <main className="inner-page">
       <SiteHeader />
       <section className="topic-page section-container">
-        <div className="topic-intro">
-          <span className="eyebrow"><span className="eyebrow-line" /> {eyebrow}</span>
-          <h1>{title} <span className="serif-word">{accent}</span></h1>
-          <p>{intro}</p>
+        <div className={styles.hero}>
+          <div className={`topic-intro ${styles.intro}`}>
+            <span className="eyebrow"><span className="eyebrow-line" /> {eyebrow}</span>
+            <h1>{title} <span className="serif-word">{accent}</span></h1>
+            <p>{intro}</p>
+          </div>
+          <div className={styles.visual}>
+            <Image src={heroImage} alt={heroImageAlt} width={900} height={620} priority />
+            <span className={styles.glow} aria-hidden="true" />
+          </div>
         </div>
         <div className="topic-grid">
           {cards.map((card) => (

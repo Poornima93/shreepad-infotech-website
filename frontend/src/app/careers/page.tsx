@@ -10,5 +10,5 @@ export default function CareersPage() {
     { eyebrow: "WHO THRIVES HERE", title: "People who make complex work clear", summary: "We welcome thoughtful builders who enjoy learning, sharing ideas, and taking responsibility for the quality of what they ship.", points: ["Care about maintainable, well-crafted work", "Communicate clearly with teammates and clients", "Stay curious about new tools while grounding choices in user needs"] },
     { eyebrow: "CAREER TRACKS", title: "Skills that move digital work forward", summary: "We work across product engineering, cloud operations, data, security, design, and quality engineering.", points: roles },
     { eyebrow: "HOW TO INTRODUCE YOURSELF", title: "Share your profile with our team", summary: "Tell us what kind of problems you like solving, the work you have done, and where you hope to grow. The hiring team can review your background and follow up when there is a suitable opportunity.", points: ["Include a current resume in PDF, DOC, or DOCX format", "Add links to a portfolio, GitHub, or relevant project work", "Contact the team for role and application details"] },
-  ]} cta="Contact the hiring team" />;
+  ]} heroImage="/images/sections/careers.svg" heroImageAlt="A welcoming, modern engineering workspace with a laptop, tools, and a growing project roadmap" cta="Contact the hiring team" />;
 }
