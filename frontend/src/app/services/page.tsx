@@ -4,6 +4,15 @@ import { services } from "@/lib/services";
 
 export const metadata: Metadata = { title: "Services | Shreepad Infotech", description: "Explore Shreepad Infotech's digital engineering, AI, cloud, cybersecurity, consulting, and managed operations capabilities." };
 
+const servicePhotos: Record<string, { src: string; alt: string }> = {
+  "digital-engineering": { src: "/images/stock/software-engineering.jpg", alt: "Software engineer working at a multi-monitor development desk" },
+  "ai-data": { src: "/images/stock/finance-analytics.jpg", alt: "Business analytics charts and reports on a desk" },
+  "cloud-infrastructure": { src: "/images/stock/cloud-data-center.jpg", alt: "Rows of servers inside a data center" },
+  cybersecurity: { src: "/images/stock/cybersecurity-engineer.jpg", alt: "Engineer monitoring code across multiple screens" },
+  "enterprise-consulting": { src: "/images/stock/team-collaboration.jpg", alt: "Colleagues working together at a laptop in an office" },
+  "managed-operations": { src: "/images/stock/cloud-data-center.jpg", alt: "Data center infrastructure maintained for reliable operations" },
+};
+
 export default function ServicesPage() {
-  return <TopicPage eyebrow="OUR CAPABILITIES" title="Integrated technology services" accent="built for outcomes." intro="From the first strategy conversation through launch and long-term operations, our six practices combine to solve complex business and technology challenges." heroImage="/images/sections/services.svg" heroImageAlt="Layered digital service architecture connecting cloud, data, security, and product engineering" cards={services.map((service) => ({ eyebrow: `PRACTICE ${service.number} · ${service.category}`, title: service.title, summary: service.intro + " " + service.details, points: [...service.deliverables, ...service.outcomes], image: service.image, imageAlt: `${service.title} visual` }))} cta="Request a capability briefing" />;
+  return <TopicPage eyebrow="OUR CAPABILITIES" title="Integrated technology services" accent="built for outcomes." intro="From the first strategy conversation through launch and long-term operations, our six practices combine to solve complex business and technology challenges." heroImage="/images/stock/team-collaboration.jpg" heroImageAlt="Technology colleagues collaborating in a modern office" cards={services.map((service) => { const photo = servicePhotos[service.slug]; return { eyebrow: `PRACTICE ${service.number} · ${service.category}`, title: service.title, summary: service.intro + " " + service.details, points: [...service.deliverables, ...service.outcomes], image: photo.src, imageAlt: photo.alt }; })} cta="Request a capability briefing" />;
 }
