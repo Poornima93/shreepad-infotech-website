@@ -194,6 +194,28 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="intro-overview" aria-labelledby="intro-overview-title">
+        <div className="section-container">
+          <div className="eyebrow"><span className="eyebrow-line" /> WHAT WE INTRODUCE</div>
+          <h2 id="intro-overview-title">A clear starting point for <span className="serif-word">your next move.</span></h2>
+          <p className="intro-overview-copy">We bring business goals and technology together through practical expertise, sector understanding, and accountable delivery.</p>
+          <div className="intro-overview-grid">
+            {[
+              { number: "01", title: "Digital & product engineering", text: "Build useful web, mobile, and API experiences designed to grow.", href: "/services" },
+              { number: "02", title: "AI & data intelligence", text: "Turn trusted data into responsible automation and clearer decisions.", href: "/services" },
+              { number: "03", title: "Cloud, security & reliability", text: "Modernize platforms with secure foundations and dependable operations.", href: "/services" },
+              { number: "04", title: "Industry-focused solutions", text: "Address real workflows across finance, healthcare, manufacturing, retail, and more.", href: "/industries" },
+              { number: "05", title: "Strategy through delivery", text: "Move from discovery and architecture to launch and ongoing improvement.", href: "/about" },
+              { number: "06", title: "A partner for what is next", text: "Start with a focused conversation about your goals, constraints, and roadmap.", href: "/contact" },
+            ].map((point) => (
+              <Link className="intro-overview-card" href={point.href} target="_blank" rel="noreferrer" key={point.number}>
+                <span>{point.number}</span><h3>{point.title}</h3><p>{point.text}</p><ArrowUpRight size={16} />
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* SERVICES PORTFOLIO */}
       <section className="section services-section" id="services">
         <div className="section-container">

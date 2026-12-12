@@ -1,0 +1,9 @@
+import type { Metadata } from "next";
+import TopicPage from "@/components/TopicPage";
+import { industries } from "@/lib/enterprise";
+
+export const metadata: Metadata = { title: "Industries | Shreepad Infotech", description: "See how Shreepad Infotech applies engineering, AI, cloud, and security to the needs of key industries." };
+
+export default function IndustriesPage() {
+  return <TopicPage eyebrow="INDUSTRIES WE SERVE" title="Domain depth across" accent="essential sectors." intro="We connect sector context with practical engineering so digital programs address the workflows, regulations, and user expectations that matter in each industry." cards={industries.map((industry) => ({ eyebrow: industry.label.toUpperCase(), title: industry.headline, summary: industry.summary, points: [...industry.imperatives, ...industry.focusAreas.map((area) => `Focus area: ${area}`)] }))} cta="Discuss your industry" />;
+}

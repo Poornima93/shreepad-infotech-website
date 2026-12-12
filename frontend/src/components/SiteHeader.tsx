@@ -6,12 +6,12 @@ import { ArrowUpRight, Menu, X } from "lucide-react";
 import { useState } from "react";
 
 const navigation = [
-  { label: "Services", href: "/#services" },
-  { label: "Industries", href: "/#industries" },
-  { label: "Solutions", href: "/#work" },
-  { label: "Insights", href: "/#insights" },
-  { label: "About", href: "/#about" },
-  { label: "Careers", href: "/#careers" },
+  { label: "Services", href: "/services" },
+  { label: "Industries", href: "/industries" },
+  { label: "Solutions", href: "/solutions" },
+  { label: "Insights", href: "/insights" },
+  { label: "About", href: "/about" },
+  { label: "Careers", href: "/careers" },
 ];
 
 export default function SiteHeader() {
@@ -32,14 +32,14 @@ export default function SiteHeader() {
 
         <nav className={menuOpen ? "main-nav nav-open" : "main-nav"} aria-label="Main navigation">
           {navigation.map((item) => (
-            <Link key={item.href} href={item.href} onClick={() => setMenuOpen(false)}>
+            <Link key={item.href} href={item.href} target="_blank" rel="noreferrer" onClick={() => setMenuOpen(false)}>
               {item.label}
             </Link>
           ))}
         </nav>
 
         <div className="header-actions">
-          <Link className="header-cta" href="/contact">
+          <Link className="header-cta" href="/contact" target="_blank" rel="noreferrer">
             Contact us <ArrowUpRight size={15} />
           </Link>
           <button
