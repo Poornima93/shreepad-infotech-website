@@ -34,7 +34,7 @@ export default function SiteFooter() {
             <ul>
               {services.map((service) => (
                 <li key={service.slug}>
-                  <Link href={`/services/${service.slug}`} target="_blank" rel="noreferrer">{service.title}</Link>
+                  <Link href={`/services/${service.slug}`}>{service.title}</Link>
                 </li>
               ))}
             </ul>
@@ -43,12 +43,12 @@ export default function SiteFooter() {
           <div className="footer-col">
             <h3>Company</h3>
             <ul>
-              <li><Link href="/industries" target="_blank" rel="noreferrer">Industries</Link></li>
-              <li><Link href="/about" target="_blank" rel="noreferrer">Delivery Methodology</Link></li>
-              <li><Link href="/solutions" target="_blank" rel="noreferrer">Solution Architectures</Link></li>
-              <li><Link href="/insights" target="_blank" rel="noreferrer">Insights &amp; AI Guide</Link></li>
-              <li><Link href="/about" target="_blank" rel="noreferrer">About Shreepad</Link></li>
-              <li><Link href="/careers" target="_blank" rel="noreferrer">Careers</Link></li>
+              <li><Link href="/industries">Industries</Link></li>
+              <li><Link href="/about">Delivery Methodology</Link></li>
+              <li><Link href="/solutions">Solution Architectures</Link></li>
+              <li><Link href="/insights">Insights &amp; AI Guide</Link></li>
+              <li><Link href="/about">About Shreepad</Link></li>
+              <li><Link href="/careers">Careers</Link></li>
             </ul>
           </div>
 
@@ -76,7 +76,7 @@ export default function SiteFooter() {
                 </a>
               </li>
               <li>
-                <Link className="footer-cta-link" href="/contact" target="_blank" rel="noreferrer">
+                <Link className="footer-cta-link" href="/contact">
                   Start a conversation <ArrowUpRight size={14} />
                 </Link>
               </li>

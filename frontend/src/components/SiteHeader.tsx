@@ -32,14 +32,14 @@ export default function SiteHeader() {
 
         <nav className={menuOpen ? "main-nav nav-open" : "main-nav"} aria-label="Main navigation">
           {navigation.map((item) => (
-            <Link key={item.href} href={item.href} target="_blank" rel="noreferrer" onClick={() => setMenuOpen(false)}>
+            <Link key={item.href} href={item.href} onClick={() => setMenuOpen(false)}>
               {item.label}
             </Link>
           ))}
         </nav>
 
         <div className="header-actions">
-          <Link className="header-cta" href="/contact" target="_blank" rel="noreferrer">
+          <Link className="header-cta" href="/contact">
             Contact us <ArrowUpRight size={15} />
           </Link>
           <button

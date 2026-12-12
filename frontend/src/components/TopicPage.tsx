@@ -46,7 +46,7 @@ export default function TopicPage({
         </div>
         <div className="topic-cta">
           <div><span className="eyebrow"><span className="eyebrow-line" /> NEXT STEP</span><h2>Ready to explore this <span className="serif-word">with us?</span></h2></div>
-          <Link className="button button-lime" href="/contact" target="_blank" rel="noreferrer">{cta} <ArrowUpRight size={16} /></Link>
+          <Link className="button button-lime" href="/contact">{cta} <ArrowUpRight size={16} /></Link>
         </div>
         <Link className="back-link" href="/"> <ArrowRight size={14} /> Back to homepage</Link>
       </section>

@@ -208,7 +208,7 @@ export default function Home() {
               { number: "05", title: "Strategy through delivery", text: "Move from discovery and architecture to launch and ongoing improvement.", href: "/about" },
               { number: "06", title: "A partner for what is next", text: "Start with a focused conversation about your goals, constraints, and roadmap.", href: "/contact" },
             ].map((point) => (
-              <Link className="intro-overview-card" href={point.href} target="_blank" rel="noreferrer" key={point.number}>
+              <Link className="intro-overview-card" href={point.href} key={point.number}>
                 <span>{point.number}</span><h3>{point.title}</h3><p>{point.text}</p><ArrowUpRight size={16} />
               </Link>
             ))}
