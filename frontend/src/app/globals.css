@@ -2807,7 +2807,7 @@ button {
 .social-rail {
   position: fixed;
   z-index: 25;
-  top: 64%;
+  top: 68%;
   left: 16px;
   display: flex;
   flex-direction: column;
