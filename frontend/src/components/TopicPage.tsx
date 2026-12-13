@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight, CheckCircle2 } from "lucide-react";
+import type { ReactNode } from "react";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
 import styles from "./TopicPage.module.css";
@@ -12,6 +13,7 @@ export type TopicCard = {
   points: string[];
   image: string;
   imageAlt: string;
+  details?: string;
 };
 
 export default function TopicPage({
@@ -23,6 +25,7 @@ export default function TopicPage({
   heroImage,
   heroImageAlt,
   cta = "Talk with our team",
+  afterCards,
 }: {
   eyebrow: string;
   title: string;
@@ -32,6 +35,7 @@ export default function TopicPage({
   heroImage: string;
   heroImageAlt: string;
   cta?: string;
+  afterCards?: ReactNode;
 }) {
   return (
     <main className="inner-page">
@@ -55,10 +59,15 @@ export default function TopicPage({
               <span className="topic-card-eyebrow">{card.eyebrow}</span>
               <h2>{card.title}</h2>
               <p>{card.summary}</p>
-              <ul>{card.points.map((point) => <li key={point}><CheckCircle2 size={16} /><span>{point}</span></li>)}</ul>
+              <details className="topic-card-details">
+                <summary>Read more <ArrowUpRight size={15} aria-hidden="true" /></summary>
+                {card.details && <p>{card.details}</p>}
+                <ul>{card.points.map((point) => <li key={point}><CheckCircle2 size={16} /><span>{point}</span></li>)}</ul>
+              </details>
             </article>
           ))}
         </div>
+        {afterCards}
         <div className="topic-cta">
           <div><span className="eyebrow"><span className="eyebrow-line" /> NEXT STEP</span><h2>Ready to explore this <span className="serif-word">with us?</span></h2></div>
           <Link className="button button-lime" href="/contact">{cta} <ArrowUpRight size={16} /></Link>

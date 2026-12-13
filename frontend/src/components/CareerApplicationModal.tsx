@@ -112,10 +112,6 @@ export default function CareerApplicationModal({ open, onClose }: CareerApplicat
               <input name="position" maxLength={100} required />
             </label>
             <label className="career-form-full">
-              <span>Brief introduction <small>(optional)</small></span>
-              <textarea name="message" rows={3} maxLength={1000} placeholder="Share your experience or what you’d like to work on." />
-            </label>
-            <label className="career-form-full">
               <span>Resume * <small>PDF, DOC, or DOCX · up to 5 MB</small></span>
               <span className="career-file-control">
                 <FileText size={17} aria-hidden="true" />
