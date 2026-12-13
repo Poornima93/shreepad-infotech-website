@@ -16,3 +16,23 @@ These project images were downloaded from Unsplash and are used under the [Unspl
 | `website-development.jpg` | Alicia Christin Gerald | https://unsplash.com/photos/developer-typing-code-on-a-laptop-screen-xaWYIbNIOdw |
 | `mobile-app-development.jpg` | Christina @ wocintechchat.com M | https://unsplash.com/photos/person-using-smartphone-and-macbook-UTw3j_aoIKM |
 | `it-helpdesk.jpg` | Arlington Research | https://unsplash.com/photos/unknown-persons-using-computer-indoors-nFLmPAf9dVc |
+
+| `it-operations-team.jpg` | Unsplash contributor | https://unsplash.com/photos/office-workers-are-busy-working-on-computers-EyRIpXtcCEU |
+| `banking-customer.jpg` | Vitaly Gariev | https://unsplash.com/photos/woman-holding-credit-card-and-phone-at-desk-HDp1gq6FsRI |
+| `technology-saas-team.jpg` | Compagnons | https://unsplash.com/photos/people-coding-at-monitors-in-workspace-Im_cQ6hQo10 |
+| `public-transit.jpg` | You Le | https://unsplash.com/photos/people-walking-near-a-tram-station-with-a-tram-fUpW8GGLhCs |
+| `digital-banking.jpg` | Atlantic Money | https://unsplash.com/photos/a-woman-holding-a-cell-phone-in-her-hand-9XrefmwkHCs |
+| `telehealth-consultation.jpg` | Vitaly Gariev | https://unsplash.com/photos/doctor-consulting-patient-via-video-call-on-laptop-JyPAY9-WNE8 |
+| `supply-chain-loading.jpg` | Jerry Wei | https://unsplash.com/photos/person-in-loading-dock-with-boxes-sYa3Xs5WeRg |
+| `ai-analytics-insight.jpg` | Jakub Żerdzicki | https://unsplash.com/photos/someone-analyzes-financial-data-on-a-tablet-EL16ACtwLxg |
+| `cloud-rack-insight.jpg` | Eric Stoynov | https://unsplash.com/photos/two-server-racks-filled-with-electronic-components-and-wires-k27hkqXuveo |
+| `security-monitoring-insight.jpg` | Cova Software | https://unsplash.com/photos/person-working-at-desk-with-monitors-aXNE7irdz-I |
+| `about-team.jpg` | Vitaly Gariev | https://unsplash.com/photos/three-business-people-collaborating-on-a-project-Wr94DVXsqZQ |
+| `discovery-workshop.jpg` | Vitaly Gariev | https://unsplash.com/photos/team-collaborating-around-a-whiteboard-in-a-modern-office-K0aM-ztA76Q |
+| `engineering-pods.jpg` | Sandisk | https://unsplash.com/photos/two-people-collaborating-on-a-laptop-in-a-bright-room-BiN7U2lF53A |
+| `security-quality-review.jpg` | Vitaly Gariev | https://unsplash.com/photos/two-colleagues-collaborating-on-a-project-at-a-laptop-tRvuRPE8cr4 |
+| `partnership-colleagues.jpg` | Unsplash contributor | https://unsplash.com/photos/two-colleagues-walking-and-talking-outside-office-building-ohjHMzOOXM8 |
+| `company-values-team.jpg` | Vitaly Gariev | https://unsplash.com/photos/diverse-team-collaborating-in-modern-office-__TSjoAY5cE |
+| `career-growth.jpg` | Vitaly Gariev | https://unsplash.com/photos/woman-working-on-laptop-in-modern-office-with-team-sOwh2ZHMGRQ |
+| `career-paths.jpg` | Unsplash contributor | https://unsplash.com/photos/two-men-working-on-laptops-in-a-modern-office-4uIRzJYYaOE |
+| `candidate-resume.jpg` | Unsplash contributor | https://unsplash.com/photos/a-woman-is-reading-a-resume-at-a-table-9si2noVCVH8 |
