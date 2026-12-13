@@ -13,3 +13,6 @@ These project images were downloaded from Unsplash and are used under the [Unspl
 | `retail-operations.jpg` | GB The Green Brand | https://unsplash.com/photos/person-using-computer-at-retail-counter-zHRAXug__6w |
 | `modern-office.jpg` | Bernd Dittrich | https://unsplash.com/photos/a-view-of-a-building-with-a-lot-of-windows-3dil0Olji38 |
 | `cybersecurity-engineer.jpg` | Esten Erbol | https://unsplash.com/photos/man-typing-on-keyboard-in-front-of-multiple-computer-monitors-Nm_hDwuVtcw |
+| `website-development.jpg` | Alicia Christin Gerald | https://unsplash.com/photos/developer-typing-code-on-a-laptop-screen-xaWYIbNIOdw |
+| `mobile-app-development.jpg` | Christina @ wocintechchat.com M | https://unsplash.com/photos/person-using-smartphone-and-macbook-UTw3j_aoIKM |
+| `it-helpdesk.jpg` | Arlington Research | https://unsplash.com/photos/unknown-persons-using-computer-indoors-nFLmPAf9dVc |

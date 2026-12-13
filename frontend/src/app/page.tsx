@@ -230,7 +230,7 @@ export default function Home() {
             </div>
             <div className="section-intro">
               <p>
-                From digital product strategy to cloud modernization and managed reliability, our six specialized practices work as one cohesive delivery engine.
+                From website and mobile development to cloud modernization and IT support, our nine specialized capabilities work as one cohesive delivery engine.
               </p>
               <Link className="arrow-link" href="/contact">
                 Request capability briefing <ArrowUpRight size={16} />
