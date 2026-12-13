@@ -46,7 +46,7 @@ export default function IndustriesShowcase() {
                   className={`industry-tab ${selected ? "active" : ""}`}
                   onClick={() => setActiveId(item.id)}
                 >
-                  <span className="industry-tab-index">0{idx + 1}</span>
+                  <span className="industry-tab-index">{String(idx + 1).padStart(2, "0")}</span>
                   <span className="industry-tab-label">{item.label}</span>
                   <ArrowRight className="industry-tab-arrow" size={16} />
                 </button>

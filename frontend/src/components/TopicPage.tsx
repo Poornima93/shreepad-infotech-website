@@ -26,6 +26,7 @@ export default function TopicPage({
   heroImageAlt,
   cta = "Talk with our team",
   afterCards,
+  gridClassName,
 }: {
   eyebrow: string;
   title: string;
@@ -36,6 +37,7 @@ export default function TopicPage({
   heroImageAlt: string;
   cta?: string;
   afterCards?: ReactNode;
+  gridClassName?: string;
 }) {
   return (
     <main className="inner-page">
@@ -52,7 +54,7 @@ export default function TopicPage({
             <span className={styles.glow} aria-hidden="true" />
           </div>
         </div>
-        <div className="topic-grid">
+        <div className={gridClassName ? `topic-grid ${gridClassName}` : "topic-grid"}>
           {cards.map((card) => (
             <article className="topic-card" key={card.title}>
               <Image className={styles.cardImage} src={card.image} alt={card.imageAlt} width={640} height={300} />

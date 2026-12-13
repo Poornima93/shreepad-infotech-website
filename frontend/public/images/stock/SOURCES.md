@@ -36,3 +36,9 @@ These project images were downloaded from Unsplash and are used under the [Unspl
 | `career-growth.jpg` | Vitaly Gariev | https://unsplash.com/photos/woman-working-on-laptop-in-modern-office-with-team-sOwh2ZHMGRQ |
 | `career-paths.jpg` | Unsplash contributor | https://unsplash.com/photos/two-men-working-on-laptops-in-a-modern-office-4uIRzJYYaOE |
 | `candidate-resume.jpg` | Unsplash contributor | https://unsplash.com/photos/a-woman-is-reading-a-resume-at-a-table-9si2noVCVH8 |
+
+| `government-sector.jpg` | Geraldine Joyce Pelingan | https://unsplash.com/photos/a-building-with-a-sign-that-says-the-city-hall-65mFB9vDO8Q |
+| `railway-sector.jpg` | al fakhry | https://unsplash.com/photos/train-at-a-station-platform-with-a-person-walking-KwBYKzvPPTA |
+| `media-sector.jpg` | Cemrecan Yurtman | https://unsplash.com/photos/filmmaker-looking-at-a-professional-camera-setup-in-a-studio-9YWyzZJxd3c |
+| `hospitality-sector.jpg` | Madeline Liu | https://unsplash.com/photos/modern-reception-desk-with-a-tree-and-people-ocbPifoMxnM |
+| `education-sector.jpg` | Ahmadreza Rezaie | https://unsplash.com/photos/children-learning-with-a-teacher-in-a-classroom-bIBc_jsNVOw |

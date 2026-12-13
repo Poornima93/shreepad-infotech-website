@@ -97,17 +97,87 @@ export const industries: IndustryItem[] = [
   },
   {
     id: "public",
-    label: "Infrastructure & Public Sector",
-    headline: "Accessible, dependable digital services built for citizen scale.",
+    label: "Public Infrastructure & Transport",
+    headline: "Reliable public infrastructure connected to everyday services.",
     summary:
-      "Deliver transparent, mobile-first service portals, document workflows, and secure cloud hosting designed for high reliability and broad accessibility.",
+      "Help infrastructure operators connect passenger information, field teams, asset maintenance, and service portals through accessible digital tools and dependable cloud operations.",
     imperatives: [
-      "Accessible multilingual web portals and grievance workflows",
-      "Tamper-evident audit trails and document management",
-      "High-availability cloud operations and cost predictability",
+      "Real-time service and asset visibility for operations teams",
+      "Accessible passenger and public information portals",
+      "Preventive maintenance workflows and incident coordination",
     ],
-    focusAreas: ["Citizen Service Portals", "Enterprise Consulting", "Managed Reliability"],
+    focusAreas: ["Infrastructure Operations", "Passenger Information", "Asset Maintenance"],
+    recommendedSlug: "cloud-infrastructure",
+  },
+  {
+    id: "government",
+    label: "Government & Public Services",
+    headline: "Citizen-first digital services with secure public platforms.",
+    summary:
+      "Modernize public services with accessible digital portals, case management, secure records, and connected workflows that make essential services easier to find and use.",
+    imperatives: [
+      "Mobile-first, multilingual citizen service portals",
+      "Secure case, document, and records management",
+      "Accessible self-service journeys with clear status updates",
+    ],
+    focusAreas: ["Digital Government Portals", "Case & Records Management", "Identity & Access"],
     recommendedSlug: "enterprise-consulting",
+  },
+  {
+    id: "railway",
+    label: "Railways & Transportation",
+    headline: "Rail operations connected from passenger journeys to control rooms.",
+    summary:
+      "Connect ticketing, passenger information, fleet and station operations, and maintenance data to help rail organizations coordinate reliable journeys at scale.",
+    imperatives: [
+      "Integrated ticketing and real-time passenger information",
+      "Station, fleet, and track asset visibility",
+      "Maintenance planning and disruption response workflows",
+    ],
+    focusAreas: ["Passenger Experience Platforms", "Rail Asset Monitoring", "Operations Control"],
+    recommendedSlug: "cloud-infrastructure",
+  },
+  {
+    id: "media",
+    label: "Media & Entertainment",
+    headline: "Content experiences built for always-on audiences.",
+    summary:
+      "Support media and entertainment teams with content platforms, streaming experiences, audience insights, and efficient digital workflows from production to distribution.",
+    imperatives: [
+      "Flexible content management and digital asset workflows",
+      "Streaming, publishing, and omnichannel audience experiences",
+      "Audience analytics, personalization, and campaign measurement",
+    ],
+    focusAreas: ["Content & Asset Platforms", "Streaming Experiences", "Audience Intelligence"],
+    recommendedSlug: "digital-engineering",
+  },
+  {
+    id: "hospitality",
+    label: "Hospitality & Travel",
+    headline: "Connected guest journeys from discovery through checkout.",
+    summary:
+      "Bring booking, guest communications, loyalty, and property operations together with responsive digital experiences and integrations for hospitality teams.",
+    imperatives: [
+      "Frictionless web and mobile booking journeys",
+      "Guest messaging, check-in, and loyalty experiences",
+      "Connected property, payment, and service operations",
+    ],
+    focusAreas: ["Booking & Guest Portals", "Property Integrations", "Guest Experience Analytics"],
+    recommendedSlug: "website-development",
+  },
+  {
+    id: "education",
+    label: "Education & EdTech",
+    headline: "Learning platforms that connect students, educators, and insight.",
+    summary:
+      "Help schools, universities, and education companies improve digital learning, student services, and academic operations while making platforms accessible across devices.",
+    imperatives: [
+      "Simple student, parent, and educator portals",
+      "Connected learning, assessment, and academic workflows",
+      "Accessible mobile experiences and actionable learning insights",
+    ],
+    focusAreas: ["Learning Management Systems", "Student Information Platforms", "Education Analytics"],
+    recommendedSlug: "mobile-app-development",
   },
 ];
 
