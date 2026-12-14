@@ -31,7 +31,6 @@ import CareerApplicationModal from "@/components/CareerApplicationModal";
 import IndustriesShowcase from "@/components/IndustriesShowcase";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
-import SocialMediaRail from "@/components/SocialMediaRail";
 import {
   companyContact,
   insights,
@@ -79,7 +78,6 @@ export default function Home() {
       </div>
 
       <SiteHeader />
-      <SocialMediaRail />
 
       {/* HERO SECTION */}
       <section className="hero">

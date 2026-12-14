@@ -3,6 +3,7 @@ import Link from "next/link";
 import { ArrowUpRight, Mail, MapPin, MessageSquare, Phone } from "lucide-react";
 import { companyContact } from "@/lib/enterprise";
 import { services } from "@/lib/services";
+import SocialMediaRail from "@/components/SocialMediaRail";
 
 export default function SiteFooter() {
   return (
@@ -86,6 +87,7 @@ export default function SiteFooter() {
 
         <div className="footer-bottom">
           <span className="copyright">© 2026 SHREEPAD INFOTECH. ALL RIGHTS RESERVED.</span>
+          <SocialMediaRail />
           <span className="footer-motto">STRATEGY · ENGINEERING · DIGITAL TRUST</span>
         </div>
       </div>
