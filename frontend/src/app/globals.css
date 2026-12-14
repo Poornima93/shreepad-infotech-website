@@ -115,13 +115,23 @@ button {
   letter-spacing: 0.03em;
 }
 
-.announcement a {
+.announcement a,
+.announcement-ask {
   display: inline-flex;
   align-items: center;
   gap: 5px;
   font-weight: 700;
   text-decoration: underline;
   text-underline-offset: 3px;
+}
+
+.announcement-ask {
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
 }
 
 .announcement-dot,

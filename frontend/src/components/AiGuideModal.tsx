@@ -1,7 +1,7 @@
 "use client";
 
 import { Bot, Send, Sparkles, X } from "lucide-react";
-import { FormEvent, useEffect, useState } from "react";
+import { FormEvent, useCallback, useEffect, useRef, useState } from "react";
 
 type ChatMessage = { role: "assistant" | "user"; content: string };
 
@@ -33,22 +33,23 @@ function localFallbackReply(message: string): string {
   if (/(cloud|migrate|devops|infrastructure|legacy)/.test(text)) {
     return "Begin with an architecture and workload dependency review, then adopt a phased strangler-pattern migration backed by Infrastructure as Code and automated CI/CD to minimize cutover risk.";
   }
-  if (/(security|cyber|zero.?trust|compliance|risk)/.test(text)) {
-    return "A Zero-Trust security posture review covering identity, APIs, cloud posture, and SDLC scanning gives your team a clear, prioritized remediation roadmap without slowing delivery.";
+  if (/(security|cyber|zero.?trust|compliance|risk|audit)/.test(text)) {
+    return "A practical starting point is a Zero-Trust security review across identity, APIs, cloud configurations, and software dependencies. Julia can help you shape that into a prioritized remediation roadmap tied to your compliance goals.";
   }
-  return "A structured discovery sprint can align your target user workflows, integration architecture, and delivery milestones into a clear roadmap across Digital Engineering, AI, Cloud, or Cybersecurity.";
+  if (/(website|web site|mobile|app|application|product|portal|digital)/.test(text)) {
+    return "Let’s align on your target users, core workflows, and integration needs. A focused product discovery sprint can turn that into a clear UX plan, dependable architecture, and a practical first release.";
+  }
+  if (/(support|helpdesk|operations|uptime|quality|testing|qa)/.test(text)) {
+    return "A practical first step is to map the support or quality bottlenecks, then prioritize monitoring, automated regression checks, and clear service targets so your team can improve reliability without slowing delivery.";
+  }
+  return "A great first step is clarifying the business outcome you want, the people and workflows involved, and your current technical constraints. Shreepad Infotech can shape that into an actionable plan across Digital Engineering, AI & Data, Cloud, or Cybersecurity.";
 }
 
 export default function AiGuideModal({ open, initialPrompt = "", onClose }: AiGuideModalProps) {
   const [prompt, setPrompt] = useState(initialPrompt);
   const [messages, setMessages] = useState<ChatMessage[]>(initialMessages);
   const [loading, setLoading] = useState(false);
-
-  useEffect(() => {
-    if (initialPrompt) {
-      setPrompt(initialPrompt);
-    }
-  }, [initialPrompt]);
+  const autoSubmittedPrompt = useRef("");
 
   useEffect(() => {
     if (!open) return;
@@ -59,7 +60,7 @@ export default function AiGuideModal({ open, initialPrompt = "", onClose }: AiGu
     return () => window.removeEventListener("keydown", onKeyDown);
   }, [open, onClose]);
 
-  async function submitQuestion(questionText: string) {
+  const submitQuestion = useCallback(async (questionText: string) => {
     const question = questionText.trim();
     if (!question || loading) return;
 
@@ -68,7 +69,8 @@ export default function AiGuideModal({ open, initialPrompt = "", onClose }: AiGu
     setLoading(true);
 
     try {
-      const apiUrl = process.env.NEXT_PUBLIC_API_URL || "http://localhost:4000";
+      const apiUrl = process.env.NEXT_PUBLIC_API_URL;
+      if (!apiUrl) throw new Error("Using Julia’s built-in recommendations");
       const response = await fetch(`${apiUrl}/api/consultation`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
@@ -85,7 +87,19 @@ export default function AiGuideModal({ open, initialPrompt = "", onClose }: AiGu
     } finally {
       setLoading(false);
     }
-  }
+  }, [loading]);
+
+  useEffect(() => {
+    if (!open) {
+      autoSubmittedPrompt.current = "";
+      return;
+    }
+    const question = initialPrompt.trim();
+    if (!question || autoSubmittedPrompt.current === question) return;
+    autoSubmittedPrompt.current = question;
+    setPrompt(question);
+    void submitQuestion(question);
+  }, [open, initialPrompt, submitQuestion]);
 
   function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();

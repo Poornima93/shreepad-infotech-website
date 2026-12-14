@@ -72,9 +72,9 @@ export default function Home() {
       <div className="announcement">
         <span className="announcement-dot" />
         <span>ENTERPRISE TECHNOLOGY &amp; AI TRANSFORMATION PARTNER</span>
-        <a href="#insights">
+        <button type="button" className="announcement-ask" onClick={() => openGuideWithPrompt("")}>
           Ask Julia <Sparkles size={13} />
-        </a>
+        </button>
       </div>
 
       <SiteHeader />
