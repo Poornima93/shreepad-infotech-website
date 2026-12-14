@@ -73,7 +73,7 @@ export default function Home() {
         <span className="announcement-dot" />
         <span>ENTERPRISE TECHNOLOGY &amp; AI TRANSFORMATION PARTNER</span>
         <a href="#insights">
-          Launch AI Solution Guide <ArrowRight size={13} />
+          Ask Julia <Sparkles size={13} />
         </a>
       </div>
 
@@ -369,7 +369,7 @@ export default function Home() {
             </div>
             <div className="section-intro">
               <p>
-                Explore our executive viewpoints or query the Shreepad AI Solution Guide for tailored starting recommendations.
+                Explore our executive viewpoints or ask Julia for a practical starting recommendation for your initiative.
               </p>
             </div>
           </div>
@@ -393,7 +393,7 @@ export default function Home() {
                   className="insight-action"
                   onClick={() => openGuideWithPrompt(article.promptSuggestion)}
                 >
-                  Ask AI Guide about this <ArrowUpRight size={15} />
+                  Ask Julia about this <ArrowUpRight size={15} />
                 </button>
               </article>
             ))}
@@ -415,17 +415,17 @@ export default function Home() {
             </div>
             <div className="ai-copy">
               <div className="eyebrow">
-                <span className="eyebrow-line" /> INTERACTIVE DISCOVERY ASSISTANT
+                <span className="eyebrow-line" /> MEET JULIA · AI ASSISTANT
               </div>
               <h2>
                 Evaluating a new initiative? <span className="serif-word">Start right here.</span>
               </h2>
               <p>
-                Describe your goal—from cloud migration and AI automation to product engineering—and receive structured next steps from our interactive solution guide.
+                Describe a goal—from cloud migration and AI automation to product engineering—and Julia will suggest clear next steps for your team.
               </p>
               <div className="ai-banner-actions">
                 <button className="button button-lime" type="button" onClick={() => openGuideWithPrompt("")}>
-                  Launch AI Solution Guide <MessageCircle size={16} />
+                  Chat with Julia <MessageCircle size={16} />
                 </button>
                 <span className="ai-note">
                   <span className="caption-pulse" /> INSTANT ARCHITECTURE DIRECTION

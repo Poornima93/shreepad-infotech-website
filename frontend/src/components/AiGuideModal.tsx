@@ -21,7 +21,7 @@ const initialMessages: ChatMessage[] = [
   {
     role: "assistant",
     content:
-      "Welcome to the Shreepad AI Solution Guide. Share a business challenge, platform goal, or modernization question and I’ll outline a practical starting path.",
+      "Hi, I’m Julia, Shreepad Infotech’s AI assistant. Tell me about a business challenge or technology goal, and I’ll help you find a practical place to start.",
   },
 ];
 
@@ -99,23 +99,21 @@ export default function AiGuideModal({ open, initialPrompt = "", onClose }: AiGu
       className="chat-overlay"
       role="dialog"
       aria-modal="true"
-      aria-label="Shreepad AI solution guide"
+      aria-label="Chat with Julia, Shreepad Infotech AI assistant"
       onMouseDown={(event) => {
         if (event.target === event.currentTarget) onClose();
       }}
     >
       <div className="chat-panel">
         <div className="chat-header">
-          <div className="chat-avatar">
+          <div className="chat-avatar" aria-hidden="true">
             <Bot size={20} />
           </div>
-          <div>
-            <strong>Shreepad AI Solution Guide</strong>
-            <span>
-              <span className="caption-pulse" /> ARCHITECTURE &amp; DISCOVERY STARTER
-            </span>
+          <div className="chat-identity">
+            <strong>Julia</strong>
+            <span className="julia-status"><span className="julia-status-dot" /> AI ASSISTANT · HERE TO HELP</span>
           </div>
-          <button type="button" onClick={onClose} aria-label="Close AI guide">
+          <button type="button" onClick={onClose} aria-label="Close Julia assistant">
             <X size={20} />
           </button>
         </div>
@@ -128,7 +126,7 @@ export default function AiGuideModal({ open, initialPrompt = "", onClose }: AiGu
           ))}
           {loading && (
             <div className="chat-message assistant typing">
-              Evaluating architecture options<span> ···</span>
+              Julia is preparing a response<span className="julia-thinking" aria-hidden="true"> •••</span>
             </div>
           )}
         </div>
@@ -153,9 +151,9 @@ export default function AiGuideModal({ open, initialPrompt = "", onClose }: AiGu
             aria-label="Your project idea"
             value={prompt}
             onChange={(event) => setPrompt(event.target.value)}
-            placeholder="Describe your initiative or technology challenge..."
+            placeholder="Ask Julia about your initiative or challenge..."
           />
-          <button type="submit" aria-label="Send message" disabled={loading || !prompt.trim()}>
+          <button type="submit" aria-label="Send message to Julia" disabled={loading || !prompt.trim()}>
             <Send size={17} />
           </button>
         </form>
