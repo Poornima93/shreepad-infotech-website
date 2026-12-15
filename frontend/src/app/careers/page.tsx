@@ -2,7 +2,12 @@ import type { Metadata } from "next";
 import TopicPage from "@/components/TopicPage";
 import CareerApplicationLauncher from "@/components/CareerApplicationLauncher";
 
-export const metadata: Metadata = { title: "Careers | Shreepad Infotech", description: "Explore career tracks at Shreepad Infotech and connect with our hiring team." };
+export const metadata: Metadata = {
+  title: "Careers",
+  description: "Explore career tracks at Shreepad Infotech and connect with our hiring team.",
+  alternates: { canonical: "/careers" },
+  openGraph: { title: "Careers | Shreepad Infotech", description: "Explore career tracks at Shreepad Infotech and connect with our hiring team.", url: "https://shreepad-infotech-website.vercel.app/careers" },
+};
 
 const roles = ["Full-Stack & Platform Engineers", "Cloud & DevSecOps Architects", "AI, Data & Analytics Specialists", "Product Designers & QA Leads"];
 

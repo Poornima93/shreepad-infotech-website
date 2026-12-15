@@ -2,7 +2,12 @@ import type { Metadata } from "next";
 import TopicPage from "@/components/TopicPage";
 import { industries } from "@/lib/enterprise";
 
-export const metadata: Metadata = { title: "Industries | Shreepad Infotech", description: "See how Shreepad Infotech applies engineering, AI, cloud, and security to the needs of key industries." };
+export const metadata: Metadata = {
+  title: "Industries",
+  description: "See how Shreepad Infotech applies engineering, AI, cloud, and security to the needs of key industries.",
+  alternates: { canonical: "/industries" },
+  openGraph: { title: "Industries We Serve | Shreepad Infotech", description: "Technology services tailored to the needs of finance, healthcare, manufacturing, public services, media, hospitality, education, and more.", url: "https://shreepad-infotech-website.vercel.app/industries" },
+};
 
 const industryPhotos: Record<string, { src: string; alt: string }> = {
   bfsi: { src: "/images/stock/banking-customer.jpg", alt: "Customer using a smartphone and bank card" },

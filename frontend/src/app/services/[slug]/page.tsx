@@ -21,8 +21,15 @@ export async function generateMetadata({ params }: ServicePageProps): Promise<Me
   if (!service) return { title: "Service not found | Shreepad Infotech" };
 
   return {
-    title: `${service.title} | Shreepad Infotech`,
+    title: service.title,
     description: service.intro,
+    alternates: { canonical: `/services/${service.slug}` },
+    openGraph: {
+      title: `${service.title} | Shreepad Infotech`,
+      description: service.intro,
+      url: `https://shreepad-infotech-website.vercel.app/services/${service.slug}`,
+      images: [{ url: service.image, alt: service.title }],
+    },
   };
 }
 

@@ -2,7 +2,12 @@ import type { Metadata } from "next";
 import TopicPage from "@/components/TopicPage";
 import { services } from "@/lib/services";
 
-export const metadata: Metadata = { title: "Services | Shreepad Infotech", description: "Explore website development, AI agents, mobile apps, digital marketing, ERP, digital engineering, cloud, cybersecurity, consulting, and support from Shreepad Infotech." };
+export const metadata: Metadata = {
+  title: "Services",
+  description: "Explore website development, AI agents, mobile apps, digital marketing, ERP, digital engineering, cloud, cybersecurity, consulting, and support from Shreepad Infotech.",
+  alternates: { canonical: "/services" },
+  openGraph: { title: "Technology Services | Shreepad Infotech", description: "Explore website, AI, mobile, ERP, cloud, security, and IT services from Shreepad Infotech.", url: "https://shreepad-infotech-website.vercel.app/services" },
+};
 
 const servicePhotos: Record<string, { src: string; alt: string }> = {
   "ai-agents": { src: "/images/stock/ai-analytics-insight.jpg", alt: "Colleague reviewing business data for an AI workflow" },

@@ -2,7 +2,12 @@ import type { Metadata } from "next";
 import TopicPage from "@/components/TopicPage";
 import { solutionBlueprints } from "@/lib/enterprise";
 
-export const metadata: Metadata = { title: "Solutions | Shreepad Infotech", description: "Explore illustrative enterprise solution architectures from Shreepad Infotech." };
+export const metadata: Metadata = {
+  title: "Solutions",
+  description: "Explore illustrative enterprise solution architectures from Shreepad Infotech.",
+  alternates: { canonical: "/solutions" },
+  openGraph: { title: "Solution Architectures | Shreepad Infotech", description: "Explore illustrative enterprise solution architectures from Shreepad Infotech.", url: "https://shreepad-infotech-website.vercel.app/solutions" },
+};
 
 const solutionPhotos = [
   { src: "/images/stock/digital-banking.jpg", alt: "Customer using a mobile banking app on a smartphone" },

@@ -2,7 +2,12 @@ import type { Metadata } from "next";
 import TopicPage from "@/components/TopicPage";
 import { insights } from "@/lib/enterprise";
 
-export const metadata: Metadata = { title: "Insights | Shreepad Infotech", description: "Practical perspectives on enterprise AI, cloud modernization, and cybersecurity." };
+export const metadata: Metadata = {
+  title: "Insights",
+  description: "Practical perspectives on enterprise AI, cloud modernization, and cybersecurity.",
+  alternates: { canonical: "/insights" },
+  openGraph: { title: "Technology Insights | Shreepad Infotech", description: "Practical perspectives on enterprise AI, cloud modernization, and cybersecurity.", url: "https://shreepad-infotech-website.vercel.app/insights" },
+};
 
 const insightPhotos = [
   { src: "/images/stock/ai-analytics-insight.jpg", alt: "Analyst reviewing business data on a tablet" },

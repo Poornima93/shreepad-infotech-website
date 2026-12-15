@@ -2,7 +2,12 @@ import type { Metadata } from "next";
 import TopicPage from "@/components/TopicPage";
 import { methodologyPillars } from "@/lib/enterprise";
 
-export const metadata: Metadata = { title: "About | Shreepad Infotech", description: "Learn about Shreepad Infotech's engineering partnership and delivery approach." };
+export const metadata: Metadata = {
+  title: "About",
+  description: "Learn about Shreepad Infotech's engineering partnership and delivery approach.",
+  alternates: { canonical: "/about" },
+  openGraph: { title: "About Shreepad Infotech", description: "Learn about Shreepad Infotech's engineering partnership and delivery approach.", url: "https://shreepad-infotech-website.vercel.app/about" },
+};
 
 const principlePhotos = [
   { src: "/images/stock/discovery-workshop.jpg", alt: "Colleagues collaborating around a whiteboard" },

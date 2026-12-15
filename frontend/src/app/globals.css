@@ -2940,9 +2940,7 @@ button {
   .hero-art .orbit-node,
   .hero-art .ai-chip { display: none; }
   .hero-art .art-caption { bottom: 10px; width: min(300px, 92%); padding-top: 7px; font-size: 8px; letter-spacing: .04em; }
-  .hero-bottom { margin-top: 20px; }
-  .hero-bottom-inner { min-height: 42px; height: auto; flex-wrap: wrap; gap: 6px 8px; padding: 8px 0; font-size: 8px; letter-spacing: .04em; }
-  .hero-bottom-inner > span:last-child { white-space: normal; }
+  .hero-bottom { display: none; }
   .trust-bar { padding: 14px 20px; }
   .trust-bar-inner { gap: 12px; }
   .trust-bar-items { gap: 10px 14px; }
@@ -2972,13 +2970,23 @@ button {
   .topic-card h2 { margin: 8px 0; font-size: 19px; }
   .topic-card > p { display: -webkit-box; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 3; font-size: 13.5px; line-height: 1.55; }
   .topic-card:has(.topic-card-details[open]) > p { display: block; overflow: visible; -webkit-line-clamp: unset; }
-  .topic-card-details { margin-top: 10px; padding-top: 8px; }
-  .topic-card-details summary { min-height: 38px; }
+  .topic-card-details { margin-top: 8px; padding-top: 6px; }
+  .topic-card-details summary { width: 100%; min-height: 36px; justify-content: space-between; padding: 3px 10px; border: 1px solid rgba(92, 228, 211, .22); border-radius: 7px; background: rgba(92, 228, 211, .05); }
   .topic-card-details > ul { gap: 8px; margin-top: 12px; }
   .topic-card li { font-size: 12.5px; }
   .topic-grid.industries-grid { grid-template-columns: 1fr; gap: 14px; }
   .cardImage { height: 118px; margin: -16px -16px 12px; width: calc(100% + 32px); }
   .topic-cta .button { width: 100%; white-space: normal; }
+  .service-card { padding: 11px 11px 14px; border-radius: 11px; }
+  .service-visual { aspect-ratio: 2.65 / 1; border-radius: 7px; }
+  .service-card-top { inset: 7px 7px auto; }
+  .service-card-top > span:first-child { max-width: calc(100% - 38px); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; padding: 4px 7px; font-size: 8px; }
+  .service-icon-badge { width: 28px; height: 28px; }
+  .service-card-body { padding: 10px 2px 0; }
+  .service-card h3 { margin-bottom: 5px; font-size: 17px; }
+  .service-card p { display: -webkit-box; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 2; font-size: 12.5px; line-height: 1.5; }
+  .service-tags { display: none; }
+  .card-cta { padding-top: 9px; font-size: 12.5px; }
   .topic-cta { align-items: flex-start; flex-direction: column; padding: 22px; }
   .contact-detail + .contact-detail {
     border-left: 0;

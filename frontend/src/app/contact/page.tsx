@@ -7,8 +7,10 @@ import { companyContact } from "@/lib/enterprise";
 import { services } from "@/lib/services";
 
 export const metadata: Metadata = {
-  title: "Contact Us | Shreepad Infotech",
+  title: "Contact",
   description: "Connect with Shreepad Infotech to discuss digital engineering, AI, cloud modernization, or cybersecurity initiatives.",
+  alternates: { canonical: "/contact" },
+  openGraph: { title: "Contact Shreepad Infotech", description: "Talk with Shreepad Infotech about your website, AI, mobile, ERP, cloud, or IT initiative.", url: "https://shreepad-infotech-website.vercel.app/contact" },
 };
 
 type ContactPageProps = {

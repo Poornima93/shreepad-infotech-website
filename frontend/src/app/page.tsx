@@ -207,7 +207,7 @@ export default function Home() {
             {services.map(({ slug, number, category, icon: Icon, image, title, text, tags }) => (
               <Link className="service-card" href={`/services/${slug}`} key={slug}>
                 <div className="service-visual">
-                  <Image src={image} alt="" width={640} height={300} />
+                  <Image src={image} alt={title} width={640} height={300} />
                   <div className="service-card-top">
                     <span>
                       {number} · {category}
