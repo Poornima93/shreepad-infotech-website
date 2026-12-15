@@ -120,7 +120,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
             <div className="related-header">
               <h3>Explore adjacent capabilities</h3>
               <Link className="arrow-link" href="/#services">
-                View all nine services <ArrowRight size={15} />
+                View all 12 services <ArrowRight size={15} />
               </Link>
             </div>
             <div className="related-grid">

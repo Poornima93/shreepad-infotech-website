@@ -3,16 +3,13 @@
 import Image from "next/image";
 import Link from "next/link";
 import {
-  Activity,
   ArrowDown,
   ArrowRight,
   ArrowUpRight,
   Asterisk,
   Bot,
   BrainCircuit,
-  BriefcaseBusiness,
   CheckCircle2,
-  Cloud,
   Code2,
   Cpu,
   Globe2,
@@ -40,12 +37,10 @@ import {
 import { services } from "@/lib/services";
 
 const capabilityRibbon = [
-  { label: "DIGITAL ENGINEERING", icon: Code2 },
-  { label: "AI & COGNITIVE DATA", icon: Cpu },
-  { label: "CLOUD & DEVOPS", icon: Cloud },
-  { label: "CYBERSECURITY", icon: ShieldCheck },
-  { label: "ENTERPRISE CONSULTING", icon: BriefcaseBusiness },
-  { label: "MANAGED OPERATIONS", icon: Activity },
+  { label: "WEB & MOBILE", icon: Code2 },
+  { label: "AI AGENTS", icon: Cpu },
+  { label: "ERP & SYSTEMS", icon: Layers3 },
+  { label: "CLOUD & SECURITY", icon: ShieldCheck },
 ];
 
 const careerTracks = [
@@ -85,19 +80,19 @@ export default function Home() {
         <div className="hero-inner">
           <div className="hero-copy">
             <div className="eyebrow">
-              <span className="eyebrow-line" /> DIGITAL ENGINEERING · AI · CLOUD MODERNIZATION
+              <span className="eyebrow-line" /> DIGITAL SERVICES FOR GROWING BUSINESSES
             </div>
             <h1>
-              Engineering intelligence.
+              Digital ideas.
               <br />
-              Accelerating <span className="serif-word">what’s next.</span>
+              Real business <span className="serif-word">momentum.</span>
             </h1>
             <p className="hero-description">
-              Shreepad Infotech partners with ambitious organizations to modernize mission-critical systems, operationalize practical AI, and build resilient digital experiences engineered for measurable scale.
+              We build websites, AI agents, mobile apps, digital marketing, and ERP software - with practical expertise from the first conversation through launch and ongoing support.
             </p>
             <div className="hero-actions">
               <Link className="button button-lime" href="/contact">
-                Start a transformation <ArrowUpRight size={17} />
+                Talk to an expert <ArrowUpRight size={17} />
               </Link>
               <a className="button button-ghost" href="#services">
                 Explore capabilities <ArrowDown size={16} />
@@ -105,16 +100,16 @@ export default function Home() {
             </div>
             <div className="hero-pillars">
               <div className="hero-pillar">
-                <strong>AI-First Core</strong>
-                <span>Governed automation &amp; data platforms</span>
+                <strong>Built around your business</strong>
+                <span>Services shaped to real goals and workflows</span>
               </div>
               <div className="hero-pillar">
-                <strong>Cloud-Native Scale</strong>
-                <span>Resilient DevOps &amp; modernization</span>
+                <strong>Expert-led delivery</strong>
+                <span>Clear planning, skilled teams, and ownership</span>
               </div>
               <div className="hero-pillar">
-                <strong>Zero-Trust Security</strong>
-                <span>Compliance &amp; resilience by design</span>
+                <strong>Support beyond launch</strong>
+                <span>Quality, security, and dependable operations</span>
               </div>
             </div>
           </div>
@@ -174,12 +169,12 @@ export default function Home() {
           <div className="hero-bottom-inner">
             <span>SHREEPAD INFOTECH</span>
             <span className="bottom-rule" />
-            <span>ADVISORY · DIGITAL ENGINEERING · CLOUD · CYBERSECURITY</span>
+            <span>WEB · AI · MOBILE · MARKETING · ERP · CLOUD</span>
           </div>
         </div>
       </section>
 
-      {/* CAPABILITY RIBBON */}
+      {/* SERVICE AND TRUST RIBBON */}
       <section className="trust-bar" aria-label="Core enterprise capabilities">
         <div className="trust-bar-inner">
           <span className="trust-bar-label">CORE PRACTICES</span>
@@ -194,28 +189,6 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="intro-overview" aria-labelledby="intro-overview-title">
-        <div className="section-container">
-          <div className="eyebrow"><span className="eyebrow-line" /> WHAT WE INTRODUCE</div>
-          <h2 id="intro-overview-title">A clear starting point for <span className="serif-word">your next move.</span></h2>
-          <p className="intro-overview-copy">We bring business goals and technology together through practical expertise, sector understanding, and accountable delivery.</p>
-          <div className="intro-overview-grid">
-            {[
-              { number: "01", title: "Digital & product engineering", text: "Build useful web, mobile, and API experiences designed to grow.", href: "/services" },
-              { number: "02", title: "AI & data intelligence", text: "Turn trusted data into responsible automation and clearer decisions.", href: "/services" },
-              { number: "03", title: "Cloud, security & reliability", text: "Modernize platforms with secure foundations and dependable operations.", href: "/services" },
-              { number: "04", title: "Industry-focused solutions", text: "Address real workflows across finance, healthcare, manufacturing, retail, and more.", href: "/industries" },
-              { number: "05", title: "Strategy through delivery", text: "Move from discovery and architecture to launch and ongoing improvement.", href: "/about" },
-              { number: "06", title: "A partner for what is next", text: "Start with a focused conversation about your goals, constraints, and roadmap.", href: "/contact" },
-            ].map((point) => (
-              <Link className="intro-overview-card" href={point.href} key={point.number}>
-                <span>{point.number}</span><h3>{point.title}</h3><p>{point.text}</p><ArrowUpRight size={16} />
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* SERVICES PORTFOLIO */}
       <section className="section services-section" id="services">
         <div className="section-container">
@@ -225,12 +198,12 @@ export default function Home() {
                 <span className="eyebrow-line" /> WHAT WE DO
               </div>
               <h2>
-                Integrated capabilities for <span className="serif-word">modern enterprises.</span>
+                Services that move <span className="serif-word">business forward.</span>
               </h2>
             </div>
             <div className="section-intro">
               <p>
-                From website and mobile development to cloud modernization and IT support, our nine specialized capabilities work as one cohesive delivery engine.
+                Start with your priority: websites, AI agents, mobile apps, digital marketing, or ERP - then explore the capabilities that support the rest of your roadmap.
               </p>
               <Link className="arrow-link" href="/contact">
                 Request capability briefing <ArrowUpRight size={16} />
@@ -262,10 +235,41 @@ export default function Home() {
                   </div>
                 </div>
                 <span className="card-cta">
-                  Explore practice <ArrowUpRight size={16} />
+                  Read more <ArrowUpRight size={16} />
                 </span>
               </Link>
             ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="expertise-section section" aria-labelledby="expertise-title">
+        <div className="section-container">
+          <div className="section-heading">
+            <div>
+              <div className="eyebrow"><span className="eyebrow-line" /> EXPERTISE &amp; TRUST</div>
+              <h2 id="expertise-title">A capable team. <span className="serif-word">A clear commitment.</span></h2>
+            </div>
+            <div className="section-intro">
+              <p>Good technology starts with listening. We bring specialist skills, straightforward communication, and reliable follow-through to every engagement.</p>
+            </div>
+          </div>
+          <div className="expertise-grid">
+            <article className="expertise-card">
+              <span className="expertise-number">01</span>
+              <h3>Practical expertise</h3>
+              <p>Web, mobile, AI, marketing, ERP, cloud, security, and IT operations working together around your needs.</p>
+            </article>
+            <article className="expertise-card">
+              <span className="expertise-number">02</span>
+              <h3>Accountable delivery</h3>
+              <p>Clear priorities, architecture guidance, delivery milestones, and direct ownership from discovery to launch.</p>
+            </article>
+            <article className="expertise-card">
+              <span className="expertise-number">03</span>
+              <h3>Support that continues</h3>
+              <p>Quality, security, monitoring, and ongoing support help your systems stay useful after release.</p>
+            </article>
           </div>
         </div>
       </section>

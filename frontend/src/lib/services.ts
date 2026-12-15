@@ -1,4 +1,4 @@
-import { Activity, BriefcaseBusiness, Cloud, Code2, Cpu, Globe, Headset, ShieldCheck, Smartphone } from "lucide-react";
+import { Activity, Bot, BriefcaseBusiness, Cloud, Code2, Cpu, Database, Globe, Headset, Megaphone, ShieldCheck, Smartphone } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 
 export type Service = {
@@ -44,8 +44,33 @@ export const services: Service[] = [
     stack: ["Next.js & React", "TypeScript", "CMS Integration", "Web Performance", "Accessibility"],
   },
   {
-    slug: "mobile-app-development",
+    slug: "ai-agents",
     number: "02",
+    category: "AI AGENTS & AUTOMATION",
+    icon: Bot,
+    image: "/images/stock/ai-analytics-insight.jpg",
+    title: "AI Agents",
+    text: "Automate useful work with AI agents grounded in your business data, workflows, and human approvals.",
+    intro: "Put practical AI agents to work on the tasks that slow your team down.",
+    details:
+      "We design task-focused agents that connect to approved knowledge and business systems, handle repeatable steps, and bring people into the loop for decisions that need judgment.",
+    tags: ["Workflow Agents", "Knowledge Assistants", "Human Review"],
+    deliverables: [
+      "Use-case discovery and workflow suitability review",
+      "Grounded assistants connected to approved business knowledge",
+      "Human approval steps, access controls, and audit trails",
+      "Evaluation, monitoring, and a measured rollout plan",
+    ],
+    outcomes: [
+      "Less time spent on repetitive information work",
+      "Answers grounded in company-approved sources",
+      "Clear oversight for sensitive actions and decisions",
+    ],
+    stack: ["LLM Orchestration", "Retrieval & Search", "Workflow Integration", "Evaluation & Guardrails"],
+  },
+  {
+    slug: "mobile-app-development",
+    number: "03",
     category: "MOBILE PRODUCTS",
     icon: Smartphone,
     image: "/images/stock/mobile-app-development.jpg",
@@ -69,8 +94,58 @@ export const services: Service[] = [
     stack: ["React Native", "iOS & Android", "REST APIs", "Mobile QA", "App Store Delivery"],
   },
   {
+    slug: "digital-marketing",
+    number: "04",
+    category: "DIGITAL MARKETING",
+    icon: Megaphone,
+    image: "/images/stock/technology-saas-team.jpg",
+    title: "Digital Marketing",
+    text: "Connect your website, search, content, and campaigns to measurable audience growth.",
+    intro: "Make every digital touchpoint easier to find, understand, and act on.",
+    details:
+      "We bring strategy, search visibility, content planning, and campaign measurement together so your digital presence supports clear business goals and keeps improving over time.",
+    tags: ["SEO & Content", "Campaigns", "Analytics"],
+    deliverables: [
+      "Digital presence and audience journey review",
+      "Search and content plans aligned with business priorities",
+      "Campaign landing pages and conversion improvements",
+      "Analytics setup with clear reporting and next steps",
+    ],
+    outcomes: [
+      "A more consistent experience from search to inquiry",
+      "Clearer visibility into campaign and content performance",
+      "A practical optimization plan based on real audience behavior",
+    ],
+    stack: ["Search Optimization", "Content Strategy", "Campaign Analytics", "Conversion Measurement"],
+  },
+  {
+    slug: "erp-system-software",
+    number: "05",
+    category: "ERP & SYSTEM SOFTWARE",
+    icon: Database,
+    image: "/images/stock/engineering-pods.jpg",
+    title: "ERP & System Software",
+    text: "Bring core business processes, operational data, and teams into a connected system.",
+    intro: "Give people one dependable way to manage the work behind your business.",
+    details:
+      "We plan and build ERP and system software around your actual operating processes, with role-based access, useful reporting, and integrations that reduce duplicate work.",
+    tags: ["ERP Platforms", "Workflow Systems", "Integrations"],
+    deliverables: [
+      "Process mapping and requirements prioritization",
+      "ERP configuration or purpose-built system development",
+      "Data migration and integrations with existing tools",
+      "Role-based dashboards, training, and rollout support",
+    ],
+    outcomes: [
+      "More consistent workflows across teams and locations",
+      "Less repeated entry and clearer operational information",
+      "A system that can adapt as business processes change",
+    ],
+    stack: ["ERP & CRM Integration", "Workflow Automation", "Data Migration", "Reporting & Dashboards"],
+  },
+  {
     slug: "digital-engineering",
-    number: "03",
+    number: "06",
     category: "EXPERIENCE & PLATFORMS",
     icon: Code2,
     image: "/images/stock/software-engineering.jpg",
@@ -95,7 +170,7 @@ export const services: Service[] = [
   },
   {
     slug: "ai-data",
-    number: "04",
+    number: "07",
     category: "COGNITIVE & ANALYTICS",
     icon: Cpu,
     image: "/images/stock/finance-analytics.jpg",
@@ -120,7 +195,7 @@ export const services: Service[] = [
   },
   {
     slug: "cloud-infrastructure",
-    number: "05",
+    number: "08",
     category: "CLOUD & MODERNIZATION",
     icon: Cloud,
     image: "/images/stock/cloud-data-center.jpg",
@@ -145,7 +220,7 @@ export const services: Service[] = [
   },
   {
     slug: "cybersecurity",
-    number: "06",
+    number: "09",
     category: "RISK & DIGITAL TRUST",
     icon: ShieldCheck,
     image: "/images/stock/cybersecurity-engineer.jpg",
@@ -170,7 +245,7 @@ export const services: Service[] = [
   },
   {
     slug: "enterprise-consulting",
-    number: "07",
+    number: "10",
     category: "STRATEGY & ARCHITECTURE",
     icon: BriefcaseBusiness,
     image: "/images/stock/team-collaboration.jpg",
@@ -195,7 +270,7 @@ export const services: Service[] = [
   },
   {
     slug: "managed-operations",
-    number: "08",
+    number: "11",
     category: "QUALITY & RELIABILITY",
     icon: Activity,
     image: "/images/stock/it-helpdesk.jpg",
@@ -220,10 +295,10 @@ export const services: Service[] = [
   },
   {
     slug: "it-support-helpdesk",
-    number: "09",
+    number: "12",
     category: "IT SUPPORT & SERVICE DESK",
     icon: Headset,
-    image: "/images/stock/it-helpdesk.jpg",
+    image: "/images/stock/it-operations-team.jpg",
     title: "IT Support & Helpdesk",
     text: "Keep people productive with responsive technical support, issue tracking, and dependable IT operations.",
     intro: "Give employees a clear, reliable path to resolve everyday technology issues.",

@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Shreepad Infotech | Enterprise Digital Engineering, AI & Cloud",
+  title: "Shreepad Infotech | Web, AI, Mobile & ERP Services",
   description:
-    "Shreepad Infotech partners with forward-looking organizations to engineer intelligent digital platforms, modernize cloud foundations, and deliver trusted enterprise outcomes.",
+    "Build websites, AI agents, mobile apps, digital marketing, and ERP systems with Shreepad Infotech. Explore practical technology services, expert delivery, and ongoing support.",
 };
 
 export default function RootLayout({
