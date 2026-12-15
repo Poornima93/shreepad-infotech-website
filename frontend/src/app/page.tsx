@@ -66,6 +66,60 @@ export default function Home() {
     <main>
       <SiteHeader />
 
+      {/* SERVICES PORTFOLIO */}
+      <section className="section services-section" id="services">
+        <div className="section-container">
+          <div className="section-heading">
+            <div>
+              <div className="eyebrow">
+                <span className="eyebrow-line" /> WHAT WE DO
+              </div>
+              <h2>
+                Services that move <span className="serif-word">business forward.</span>
+              </h2>
+            </div>
+            <div className="section-intro">
+              <p>
+                Start with your priority: websites, AI agents, mobile apps, digital marketing, or ERP - then explore the capabilities that support the rest of your roadmap.
+              </p>
+              <Link className="arrow-link" href="/contact">
+                Request capability briefing <ArrowUpRight size={16} />
+              </Link>
+            </div>
+          </div>
+
+          <div className="service-grid">
+            {services.map(({ slug, number, category, icon: Icon, image, title, text, tags }) => (
+              <Link className="service-card" href={`/services/${slug}`} key={slug}>
+                <div className="service-visual">
+                  <Image src={image} alt="" width={640} height={300} />
+                  <div className="service-card-top">
+                    <span>
+                      {number} · {category}
+                    </span>
+                    <span className="service-icon-badge">
+                      <Icon size={17} strokeWidth={1.7} />
+                    </span>
+                  </div>
+                </div>
+                <div className="service-card-body">
+                  <h3>{title}</h3>
+                  <p>{text}</p>
+                  <div className="service-tags">
+                    {tags.map((tag) => (
+                      <span key={tag}>{tag}</span>
+                    ))}
+                  </div>
+                </div>
+                <span className="card-cta">
+                  Read more <ArrowUpRight size={16} />
+                </span>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* HERO SECTION */}
       <section className="hero">
         <div className="hero-grid" aria-hidden="true" />
@@ -176,60 +230,6 @@ export default function Home() {
                 <Icon size={17} />
                 <span>{label}</span>
               </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* SERVICES PORTFOLIO */}
-      <section className="section services-section" id="services">
-        <div className="section-container">
-          <div className="section-heading">
-            <div>
-              <div className="eyebrow">
-                <span className="eyebrow-line" /> WHAT WE DO
-              </div>
-              <h2>
-                Services that move <span className="serif-word">business forward.</span>
-              </h2>
-            </div>
-            <div className="section-intro">
-              <p>
-                Start with your priority: websites, AI agents, mobile apps, digital marketing, or ERP - then explore the capabilities that support the rest of your roadmap.
-              </p>
-              <Link className="arrow-link" href="/contact">
-                Request capability briefing <ArrowUpRight size={16} />
-              </Link>
-            </div>
-          </div>
-
-          <div className="service-grid">
-            {services.map(({ slug, number, category, icon: Icon, image, title, text, tags }) => (
-              <Link className="service-card" href={`/services/${slug}`} key={slug}>
-                <div className="service-visual">
-                  <Image src={image} alt="" width={640} height={300} />
-                  <div className="service-card-top">
-                    <span>
-                      {number} · {category}
-                    </span>
-                    <span className="service-icon-badge">
-                      <Icon size={17} strokeWidth={1.7} />
-                    </span>
-                  </div>
-                </div>
-                <div className="service-card-body">
-                  <h3>{title}</h3>
-                  <p>{text}</p>
-                  <div className="service-tags">
-                    {tags.map((tag) => (
-                      <span key={tag}>{tag}</span>
-                    ))}
-                  </div>
-                </div>
-                <span className="card-cta">
-                  Read more <ArrowUpRight size={16} />
-                </span>
-              </Link>
             ))}
           </div>
         </div>

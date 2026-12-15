@@ -773,6 +773,8 @@ button {
 }
 
 /* Services Grid */
+.services-section { padding-top: 54px; }
+
 .service-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -2865,6 +2867,7 @@ button {
   .section {
     padding: 68px 20px;
   }
+  .services-section { padding-top: 40px; }
   .section-heading {
     flex-direction: column;
     align-items: flex-start;
