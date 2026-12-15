@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight, Menu, X } from "lucide-react";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 const navigation = [
   { label: "Services", href: "/services" },
@@ -16,9 +16,38 @@ const navigation = [
 
 export default function SiteHeader() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const [headerHidden, setHeaderHidden] = useState(false);
+
+  useEffect(() => {
+    let previousScrollY = window.scrollY;
+    let animationFrame = 0;
+
+    function handleScroll() {
+      if (animationFrame) return;
+      animationFrame = window.requestAnimationFrame(() => {
+        const currentScrollY = window.scrollY;
+        const scrollDelta = currentScrollY - previousScrollY;
+
+        if (menuOpen || currentScrollY <= 24 || scrollDelta < -4) {
+          setHeaderHidden(false);
+        } else if (scrollDelta > 6) {
+          setHeaderHidden(true);
+        }
+
+        previousScrollY = currentScrollY;
+        animationFrame = 0;
+      });
+    }
+
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    return () => {
+      window.removeEventListener("scroll", handleScroll);
+      if (animationFrame) window.cancelAnimationFrame(animationFrame);
+    };
+  }, [menuOpen]);
 
   return (
-    <header className="site-header">
+    <header className={headerHidden && !menuOpen ? "site-header site-header-hidden" : "site-header"}>
       <div className="header-inner">
         <Link className="brand" href="/" aria-label="Shreepad Infotech home" onClick={() => setMenuOpen(false)}>
           <span className="brand-mark">
