@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowRight, ArrowUpRight, CheckCircle2, Layers } from "lucide-react";
+import { ArrowDown, ArrowRight, ArrowUpRight, CheckCircle2, Layers } from "lucide-react";
 import { useState } from "react";
 import { industries } from "@/lib/enterprise";
 import { services } from "@/lib/services";
@@ -63,19 +63,23 @@ export default function IndustriesShowcase() {
               <p>{activeIndustry.summary}</p>
             </div>
 
-            <div className="industry-imperatives">
-              <h4>Key Business Imperatives</h4>
-              <ul>
-                {activeIndustry.imperatives.map((point) => (
-                  <li key={point}>
-                    <CheckCircle2 size={16} />
-                    <span>{point}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            <div className="industry-focus-row">
+            <details className="industry-extra-details">
+              <summary>
+                <span className="industry-read-more">Read more about this sector</span>
+                <span className="industry-read-less">Show less</span>
+                <ArrowDown size={15} aria-hidden="true" />
+              </summary>
+              <div className="industry-imperatives">
+                <h4>Key Business Imperatives</h4>
+                <ul>
+                  {activeIndustry.imperatives.map((point) => (
+                    <li key={point}>
+                      <CheckCircle2 size={16} />
+                      <span>{point}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
               <div className="industry-focus-chips">
                 {activeIndustry.focusAreas.map((area) => (
                   <span key={area} className="focus-chip">
@@ -84,14 +88,15 @@ export default function IndustriesShowcase() {
                   </span>
                 ))}
               </div>
-              <div className="industry-panel-actions">
-                <Link className="button button-lime" href={`/contact?industry=${encodeURIComponent(activeIndustry.label)}&service=${recommendedService.slug}`}>
-                  Explore {activeIndustry.label.split("&")[0].trim()} solutions <ArrowUpRight size={16} />
-                </Link>
-                <Link className="text-link" href={`/services/${recommendedService.slug}`}>
-                  Related: {recommendedService.title} <ArrowRight size={15} />
-                </Link>
-              </div>
+            </details>
+
+            <div className="industry-panel-actions">
+              <Link className="button button-lime" href={`/contact?industry=${encodeURIComponent(activeIndustry.label)}&service=${recommendedService.slug}`}>
+                Explore {activeIndustry.label.split("&")[0].trim()} solutions <ArrowUpRight size={16} />
+              </Link>
+              <Link className="text-link" href={`/services/${recommendedService.slug}`}>
+                Related: {recommendedService.title} <ArrowRight size={15} />
+              </Link>
             </div>
           </div>
         </div>

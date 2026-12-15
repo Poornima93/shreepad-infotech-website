@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, ArrowUpRight, CheckCircle2 } from "lucide-react";
+import { ArrowDown, ArrowRight, ArrowUpRight, CheckCircle2 } from "lucide-react";
 import type { ReactNode } from "react";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
@@ -62,7 +62,11 @@ export default function TopicPage({
               <h2>{card.title}</h2>
               <p>{card.summary}</p>
               <details className="topic-card-details">
-                <summary>Read more <ArrowUpRight size={15} aria-hidden="true" /></summary>
+                <summary>
+                  <span className="topic-read-more">Read more</span>
+                  <span className="topic-read-less">Read less</span>
+                  <ArrowDown size={15} aria-hidden="true" />
+                </summary>
                 {card.details && <p>{card.details}</p>}
                 <ul>{card.points.map((point) => <li key={point}><CheckCircle2 size={16} /><span>{point}</span></li>)}</ul>
               </details>
