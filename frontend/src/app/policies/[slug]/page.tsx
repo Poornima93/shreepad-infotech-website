@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useParams } from "next/navigation";
-import { ArrowLeft, ChevronDown } from "lucide-react";
+import { ArrowUpRight, CalendarDays, ChevronDown } from "lucide-react";
 import { useState } from "react";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
@@ -66,19 +66,66 @@ const faqs = [
 
 export default function PolicyPage() {
   const [openFaq, setOpenFaq] = useState<number | null>(0);
-  const routeParams = useParams<{ slug: string }>();
-  const slug = routeParams.slug;
+  const routeParams = useParams<{ slug: string | string[] }>();
+  const routeSlug = routeParams?.slug;
+  const slug = (Array.isArray(routeSlug) ? routeSlug[0] : routeSlug ?? "").toLowerCase();
   const policy = policies[slug];
+  const isFaq = slug === "faqs";
+  const pageTitle = isFaq ? "Frequently Asked Questions (FAQs)" : policy?.title ?? "Policies & help";
+  const sections = isFaq ? faqs.map((faq, index) => ({ id: `faq-${index + 1}`, title: faq.question })) : (policy?.sections ?? []).map((section, index) => ({ id: `policy-section-${index + 1}`, title: section.title }));
 
   return (
     <main className="inner-page">
       <SiteHeader />
+      <section className="policy-hero">
+        <div className="policy-hero-inner section-container">
+          <nav className="policy-breadcrumb" aria-label="Breadcrumb">
+            <Link href="/">Home</Link><span>/</span><span>Policies &amp; help</span><span>/</span><span aria-current="page">{pageTitle}</span>
+          </nav>
+          <span className="policy-kicker">SHREEPAD INFOTECH · POLICIES &amp; HELP</span>
+          <h1>{isFaq ? "Frequently Asked Questions" : pageTitle} <span>{!isFaq && pageTitle !== "Policies & help" ? "— Shreepad Infotech" : ""}</span></h1>
+          <p>{isFaq ? "Quick answers about our services, project discussions, and working together." : policy?.intro ?? "This page could not be found."}</p>
+          <div className="policy-updated"><CalendarDays size={15} /> Last updated 22 December 2026</div>
+        </div>
+      </section>
+
       <section className="policy-page section-container">
-        <div className="eyebrow"><span className="eyebrow-line" /> POLICIES &amp; HELP</div>
-        <h1>{slug === "faqs" ? "Frequently Asked Questions" : policy?.title ?? "Policies & help"}</h1>
-        <p className="policy-intro">{slug === "faqs" ? "Quick answers about our services, project discussions, and working together." : policy?.intro ?? "This page could not be found."}</p>
-        {slug === "faqs" ? <div className="faq-list">{faqs.map((faq, index) => <section className="faq-item" key={faq.question}><button type="button" aria-expanded={openFaq === index} onClick={() => setOpenFaq(openFaq === index ? null : index)}><span>{faq.question}</span><ChevronDown size={18} /></button>{openFaq === index && <p>{faq.answer}</p>}</section>)}</div> : <div className="policy-sections">{policy?.sections.map((section) => <section className="policy-section" key={section.title}><h2>{section.title}</h2><p>{section.body}</p></section>)}</div>}
-        <Link className="back-link" href="/"><ArrowLeft size={14} /> Back to homepage</Link>
+        <div className="policy-layout">
+          <div className="policy-content-card">
+            {isFaq ? (
+              <div className="faq-list">
+                {faqs.map((faq, index) => (
+                  <section className="faq-item" id={`faq-${index + 1}`} key={faq.question}>
+                    <button type="button" aria-expanded={openFaq === index} onClick={() => setOpenFaq(openFaq === index ? null : index)}>
+                      <span>{faq.question}</span><ChevronDown size={18} />
+                    </button>
+                    {openFaq === index && <p>{faq.answer}</p>}
+                  </section>
+                ))}
+              </div>
+            ) : policy ? (
+              <div className="policy-sections">
+                {policy.sections.map((section, index) => (
+                  <article className="policy-section" id={`policy-section-${index + 1}`} key={section.title}>
+                    <h2>{section.title}</h2><p>{section.body}</p>
+                  </article>
+                ))}
+              </div>
+            ) : <p className="policy-intro">This page could not be found.</p>}
+          </div>
+
+          <aside className="policy-sidebar">
+            <h2>{isFaq ? "Browse questions" : "On this page"}</h2>
+            <nav aria-label={isFaq ? "FAQ questions" : "Policy sections"}>
+              <ul>{sections.map((section) => <li key={section.id}><a href={`#${section.id}`}>{section.title}</a></li>)}</ul>
+            </nav>
+            <div className="policy-sidebar-contact">
+              <strong>Need help?</strong>
+              <p>Contact our team if you have questions about this information.</p>
+              <a href={`mailto:${companyContact.email}`}>{companyContact.email}<ArrowUpRight size={14} /></a>
+            </div>
+          </aside>
+        </div>
       </section>
       <SiteFooter />
     </main>

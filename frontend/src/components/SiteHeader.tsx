@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight, ChevronDown, Menu, X } from "lucide-react";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { industries, solutionBlueprints } from "@/lib/enterprise";
 import { services } from "@/lib/services";
 
@@ -18,39 +18,10 @@ const navigation = [
 
 export default function SiteHeader() {
   const [menuOpen, setMenuOpen] = useState(false);
-  const [headerHidden, setHeaderHidden] = useState(false);
   const [activeMenu, setActiveMenu] = useState<string | null>(null);
 
-  useEffect(() => {
-    let previousScrollY = window.scrollY;
-    let animationFrame = 0;
-
-    function handleScroll() {
-      if (animationFrame) return;
-      animationFrame = window.requestAnimationFrame(() => {
-        const currentScrollY = window.scrollY;
-        const scrollDelta = currentScrollY - previousScrollY;
-
-        if (menuOpen || activeMenu || currentScrollY <= 24 || scrollDelta < -4) {
-          setHeaderHidden(false);
-        } else if (scrollDelta > 6) {
-          setHeaderHidden(true);
-        }
-
-        previousScrollY = currentScrollY;
-        animationFrame = 0;
-      });
-    }
-
-    window.addEventListener("scroll", handleScroll, { passive: true });
-    return () => {
-      window.removeEventListener("scroll", handleScroll);
-      if (animationFrame) window.cancelAnimationFrame(animationFrame);
-    };
-  }, [menuOpen, activeMenu]);
-
   return (
-    <header className={headerHidden && !menuOpen && !activeMenu ? "site-header site-header-hidden" : "site-header"} onKeyDown={(event) => { if (event.key === "Escape") setActiveMenu(null); }}>
+    <header className="site-header" onKeyDown={(event) => { if (event.key === "Escape") setActiveMenu(null); }}>
       <div className="header-inner">
         <Link className="brand" href="/" aria-label="Shreepad Infotech home" onClick={() => { setMenuOpen(false); setActiveMenu(null); }}>
           <span className="brand-mark">

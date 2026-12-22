@@ -84,18 +84,18 @@ export default function SiteFooter() {
             </ul>
           </div>
 
-        </div>
+          <div className="footer-col footer-support-col">
+            <h3>Support</h3>
+            <ul>
+              <li><Link href="/policies/terms-and-conditions">Terms &amp; Conditions</Link></li>
+              <li><Link href="/policies/privacy-policy">Privacy Policy</Link></li>
+              <li><Link href="/policies/refund-policy">Refund Policy</Link></li>
+              <li><Link href="/policies/integrated-policy">Integrated Policy</Link></li>
+              <li><Link href="/policies/faqs">Frequently Asked Questions (FAQs)</Link></li>
+            </ul>
+          </div>
 
-        <nav className="footer-policy-nav" aria-label="Policies and help">
-          <span className="footer-policy-label">Policies &amp; help</span>
-          <ul>
-            <li><Link href="/policies/terms-and-conditions">Terms &amp; Conditions</Link></li>
-            <li><Link href="/policies/privacy-policy">Privacy Policy</Link></li>
-            <li><Link href="/policies/refund-policy">Refund Policy</Link></li>
-            <li><Link href="/policies/integrated-policy">Integrated Policy</Link></li>
-            <li><Link href="/policies/faqs">Frequently Asked Questions (FAQs)</Link></li>
-          </ul>
-        </nav>
+        </div>
 
         <div className="footer-bottom">
           <span className="copyright">© 2026 SHREEPAD INFOTECH. ALL RIGHTS RESERVED.</span>

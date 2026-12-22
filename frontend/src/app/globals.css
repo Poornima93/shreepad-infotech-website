@@ -151,18 +151,10 @@ button {
 
 /* Header */
 .site-header {
-  position: sticky;
-  top: 0;
+  position: relative;
   z-index: 30;
   background: transparent;
   border-bottom: 0;
-  transition: transform 220ms ease;
-  will-change: transform;
-}
-
-.site-header-hidden {
-  transform: translateY(-100%);
-  pointer-events: none;
 }
 
 .header-inner {
@@ -1870,8 +1862,8 @@ button {
 
 .footer-grid {
   display: grid;
-  grid-template-columns: 1.35fr 0.85fr 0.85fr 1.15fr;
-  gap: 40px;
+  grid-template-columns: minmax(210px, 1.35fr) repeat(3, minmax(0, 0.85fr)) minmax(190px, 1fr);
+  gap: 24px;
   padding-bottom: 40px;
   border-bottom: 1px solid rgba(165, 190, 226, 0.14);
 }
@@ -1927,55 +1919,8 @@ button {
   transition: color 0.2s;
 }
 
-.footer-policy-nav {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 28px;
-  padding: 20px 0;
-  border-bottom: 1px solid rgba(165, 190, 226, 0.14);
-}
-
-.footer-policy-label {
-  flex: 0 0 auto;
-  color: #dce7f7;
-  font: 500 11px var(--mono);
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-}
-
-.footer-policy-nav ul {
-  display: flex;
-  align-items: center;
-  justify-content: flex-end;
-  flex-wrap: wrap;
-  gap: 8px 0;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.footer-policy-nav li + li::before {
-  content: "";
-  display: inline-block;
-  width: 1px;
-  height: 13px;
-  margin: 0 18px;
-  vertical-align: middle;
-  background: rgba(165, 190, 226, 0.25);
-}
-
-.footer-policy-nav a {
-  color: #9fb0c8;
-  font-size: 12.5px;
-  line-height: 1.5;
-  transition: color 0.2s;
-}
-
-.footer-policy-nav a:hover,
-.footer-policy-nav a:focus-visible {
-  color: var(--green);
-}
+.footer-support-col ul { gap: 11px; }
+.footer-support-col li a { display: inline-block; max-width: 100%; }
 
 .footer-contact-list a {
   display: flex;
@@ -2971,11 +2916,6 @@ button {
   .main-nav.nav-open {
     display: flex;
   }
-  .footer-policy-nav { display: block; padding: 18px 0; }
-  .footer-policy-label { display: block; margin-bottom: 12px; }
-  .footer-policy-nav ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); justify-content: start; gap: 10px 18px; }
-  .footer-policy-nav li + li::before { display: none; }
-  .footer-policy-nav a { font-size: 12px; }
   .main-nav .nav-item { display: block; height: auto; border-bottom: 1px solid rgba(164, 194, 232, 0.12); }
   .nav-item-heading { min-height: 48px; justify-content: space-between; }
   .main-nav .nav-item-heading > a {
@@ -3184,6 +3124,57 @@ button {
 @keyframes julia-thinking {
   0%, 100% { opacity: .35; }
   50% { opacity: 1; }
+}
+
+/* Dedicated policy and FAQ pages */
+.policy-hero { position: relative; overflow: hidden; padding: 44px 24px 48px; border-bottom: 1px solid rgba(164, 194, 232, .18); background: radial-gradient(ellipse at 78% 14%, rgba(92, 228, 211, .18), transparent 42%), linear-gradient(125deg, #0a4250, #0c5964 48%, #123b58); }
+.policy-hero::after { position: absolute; inset: 0; content: ""; pointer-events: none; opacity: .18; background-image: radial-gradient(rgba(220, 248, 249, .65) .7px, transparent .8px); background-size: 12px 12px; mask-image: linear-gradient(100deg, transparent, #000 55%, #000); }
+.policy-hero-inner { position: relative; z-index: 1; }
+.policy-breadcrumb { display: flex; align-items: center; flex-wrap: wrap; gap: 9px; margin-bottom: 28px; color: rgba(234, 247, 255, .82); font-size: 12px; }
+.policy-breadcrumb a { color: #fff; }
+.policy-breadcrumb span:last-child { color: rgba(225, 244, 252, .72); }
+.policy-kicker { color: #b7eee8; font: 500 10px var(--mono); letter-spacing: .15em; }
+.policy-hero h1 { max-width: 1000px; margin: 12px 0; color: #f7fbff; font-size: clamp(32px, 5vw, 54px); line-height: 1.12; letter-spacing: -.035em; }
+.policy-hero h1 > span { color: rgba(221, 240, 250, .78); font-weight: 500; }
+.policy-hero > .policy-hero-inner > p { max-width: 760px; margin: 0; color: #e0edf4; font-size: 15px; line-height: 1.7; }
+.policy-updated { display: inline-flex; align-items: center; gap: 8px; margin-top: 20px; padding: 8px 12px; border: 1px solid rgba(225, 245, 248, .28); border-radius: 999px; background: rgba(5, 35, 48, .2); color: #edf9fa; font-size: 12px; }
+.policy-page { padding: 42px 24px 76px; }
+.policy-layout { display: grid; grid-template-columns: minmax(0, 1.75fr) minmax(230px, .75fr); align-items: start; gap: 20px; }
+.policy-content-card, .policy-sidebar { border: 1px solid rgba(164, 194, 232, .16); border-radius: 12px; background: linear-gradient(155deg, rgba(16, 31, 52, .92), rgba(9, 18, 33, .96)); box-shadow: 0 18px 42px rgba(1, 6, 17, .18); }
+.policy-content-card { padding: clamp(20px, 3vw, 32px); }
+.policy-sections, .faq-list { display: grid; }
+.policy-section { padding: 0 0 22px; scroll-margin-top: 108px; }
+.policy-section + .policy-section { padding-top: 22px; border-top: 1px solid rgba(164, 194, 232, .14); }
+.policy-section:last-child { padding-bottom: 0; }
+.policy-section h2 { margin: 0 0 9px; color: #edf4ff; font-size: 18px; line-height: 1.4; }
+.policy-section p, .faq-item p { margin: 0; color: #afc0d7; font-size: 14px; line-height: 1.8; }
+.policy-sidebar { position: sticky; top: 100px; padding: 22px; }
+.policy-sidebar > h2 { margin: 0 0 14px; color: #f0f5ff; font-size: 16px; }
+.policy-sidebar nav ul { display: grid; gap: 0; margin: 0; padding: 0; list-style: none; }
+.policy-sidebar nav li + li { border-top: 1px solid rgba(164, 194, 232, .12); }
+.policy-sidebar nav a { display: block; padding: 10px 0; color: #aebfd5; font-size: 12px; line-height: 1.5; }
+.policy-sidebar nav a:hover, .policy-sidebar nav a:focus-visible { color: var(--green); }
+.policy-sidebar-contact { margin-top: 18px; padding: 15px; border: 1px solid rgba(92, 228, 211, .16); border-radius: 9px; background: rgba(92, 228, 211, .045); }
+.policy-sidebar-contact strong { color: #eaf2ff; font-size: 13px; }
+.policy-sidebar-contact p { margin: 6px 0 10px; color: #9fb0c8; font-size: 12px; line-height: 1.6; }
+.policy-sidebar-contact a { display: inline-flex; align-items: center; gap: 5px; color: var(--green); font-size: 12px; }
+.faq-item { scroll-margin-top: 108px; border-bottom: 1px solid rgba(164, 194, 232, .14); }
+.faq-item:last-child { border-bottom: 0; }
+.faq-item > button { display: flex; width: 100%; align-items: center; justify-content: space-between; gap: 16px; padding: 18px 0; border: 0; background: transparent; color: #edf4ff; text-align: left; font-weight: 600; cursor: pointer; }
+.faq-item > button svg { flex: 0 0 auto; color: var(--green); transition: transform .2s; }
+.faq-item > button[aria-expanded="true"] svg { transform: rotate(180deg); }
+.faq-item > p { padding: 0 24px 18px 0; }
+.policy-intro { margin: 0; color: var(--muted); font-size: 14px; }
+
+@media (max-width: 1024px) {
+  .policy-layout { grid-template-columns: 1fr; }
+  .policy-sidebar { position: static; }
+}
+
+@media (max-width: 720px) {
+  .policy-hero { padding: 34px 20px 38px; }
+  .policy-breadcrumb { margin-bottom: 22px; }
+  .policy-page { padding: 36px 20px 58px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
