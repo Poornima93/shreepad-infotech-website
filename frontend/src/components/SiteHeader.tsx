@@ -43,7 +43,7 @@ export default function SiteHeader() {
               <div className="nav-popover" aria-label={`${item.label} sections`}>
                 <div className="nav-popover-heading"><span>{item.label}</span><Link href={item.href} onClick={() => { setMenuOpen(false); setActiveMenu(null); }}>View all <ArrowUpRight size={14} /></Link></div>
                 <div className="nav-popover-grid">
-                  {item.items.map((subItem) => <Link className="nav-popover-card" href={subItem.href} key={subItem.title} onClick={() => { setMenuOpen(false); setActiveMenu(null); }}><strong>{subItem.title}<ArrowRight size={14} /></strong><span>{subItem.text}</span></Link>)}
+                  {item.items.map((subItem) => <Link className="nav-popover-card" href={subItem.href} key={subItem.title} onClick={() => { setMenuOpen(false); setActiveMenu(null); }}><strong>{subItem.title}<ArrowRight size={14} /></strong></Link>)}
                 </div>
               </div>
             </div>
