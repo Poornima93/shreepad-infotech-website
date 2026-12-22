@@ -83,6 +83,17 @@ export default function SiteFooter() {
               </li>
             </ul>
           </div>
+
+          <div className="footer-col footer-policies">
+            <h3>Policies &amp; help</h3>
+            <ul>
+              <li><Link href="/policies/terms-and-conditions">Terms &amp; Conditions</Link></li>
+              <li><Link href="/policies/privacy-policy">Privacy Policy</Link></li>
+              <li><Link href="/policies/refund-policy">Refund Policy</Link></li>
+              <li><Link href="/policies/integrated-policy">Integrated Policy</Link></li>
+              <li><Link href="/policies/faqs">Frequently Asked Questions (FAQs)</Link></li>
+            </ul>
+          </div>
         </div>
 
         <div className="footer-bottom">
